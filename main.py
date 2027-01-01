@@ -1,9 +1,7 @@
 from pathlib import Path
 import pandas as pd
 
-
 #cleaning data 
-
 from src.cleaning import clean_data
 RAW = Path("dataset/raw/netflix_titles.csv")
 CLEAN = Path("dataset/processed/netflix_cleaned.csv")
